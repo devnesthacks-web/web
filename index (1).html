@@ -1,0 +1,1009 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DevNest Hacks 2027 — The Theme Is Sealed</title>
+<meta name="description" content="DevNest Hacks is a fully remote, AI-leveraged 48-hour hackathon. The theme stays sealed until the opening ceremony — every builder on Earth hears it at the same minute. January 29–31, 2027.">
+<meta name="theme-color" content="#081124">
+<meta name="robots" content="noindex"><!-- DELETE THIS LINE ON LAUNCH DAY (SEPT 14) -->
+<link rel="canonical" href="https://devnesthacks.com/">
+<meta property="og:title" content="DevNest Hacks 2027 — The Theme Is Sealed">
+<meta property="og:description" content="48 hours. Fully remote. Four sealed tracks revealed live at kickoff. Jan 29–31, 2027 — free, worldwide.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://devnesthacks.com/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23081124'/%3E%3Cpath d='M5 7l2 8 9 6 9-6 2-8-11 7z' fill='none' stroke='%23E9AE3F' stroke-width='2'/%3E%3Cpath d='M11 21h10v6H11z' fill='none' stroke='%23E9AE3F' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Event","name":"DevNest Hacks 2027","startDate":"2027-01-29T18:00:00-05:00","endDate":"2027-01-31T22:00:00-05:00","eventAttendanceMode":"https://schema.org/OnlineEventAttendanceMode","eventStatus":"https://schema.org/EventScheduled","location":{"@type":"VirtualLocation","url":"https://devnesthacks.com"},"description":"A 48-hour, fully remote, AI-leveraged hackathon with a sealed theme revealed live at kickoff.","organizer":{"@type":"Organization","name":"DevNest Hacks","email":"hello@devnesthacks.com"},"isAccessibleForFree":true}
+</script>
+<style>
+:root{
+  --ink-0:#070F1F;
+  --ink-1:#0B1830;
+  --ink-2:#102341;
+  --line:rgba(110,150,205,.15);
+  --line-2:rgba(110,150,205,.34);
+  --gold:#E9AE3F;
+  --gold-2:#F4C863;
+  --paper:#ECF1F9;
+  --mute:#94A7C4;
+  --blue:#5E86BA;
+  --max:1200px;
+  --r:2px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  background:var(--ink-0);
+  color:var(--paper);
+  font-family:'IBM Plex Sans',system-ui,sans-serif;
+  font-size:16px;line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+/* blueprint grid backdrop, two scales */
+body::before{
+  content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+  background-image:
+    linear-gradient(rgba(110,150,205,.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(110,150,205,.055) 1px, transparent 1px),
+    linear-gradient(rgba(110,150,205,.028) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(110,150,205,.028) 1px, transparent 1px);
+  background-size:120px 120px,120px 120px,24px 24px,24px 24px;
+}
+::selection{background:var(--gold);color:var(--ink-0)}
+h1,h2,h3{font-family:'Big Shoulders Display',sans-serif;line-height:1.02;text-transform:uppercase}
+.mono{font-family:'IBM Plex Mono',monospace}
+a{color:inherit}
+img,svg{display:block;max-width:100%}
+section{position:relative;z-index:1}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 28px}
+.skip{
+  position:absolute;left:-9999px;top:0;z-index:100;
+  background:var(--gold);color:var(--ink-0);padding:10px 18px;
+  font-family:'IBM Plex Mono';font-size:13px;text-decoration:none;
+}
+.skip:focus{left:12px;top:12px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+/* ---------- header ---------- */
+header{
+  position:fixed;top:0;left:0;right:0;z-index:50;
+  background:rgba(7,15,31,.84);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  max-width:var(--max);margin:0 auto;padding:0 28px;height:66px;
+  display:flex;align-items:center;justify-content:space-between;gap:20px;
+}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;flex:none}
+.brand svg{width:32px;height:32px}
+.brand-name{
+  font-family:'Big Shoulders Display';font-weight:700;font-size:20px;
+  letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;
+}
+.brand-name b{color:var(--gold);font-weight:700}
+.nav-links{display:flex;gap:26px;align-items:center;list-style:none}
+.nav-links a{
+  font-family:'IBM Plex Mono';font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--mute);text-decoration:none;transition:color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--gold)}
+.nav-right{display:flex;align-items:center;gap:14px}
+.btn{
+  display:inline-flex;align-items:center;gap:10px;
+  font-family:'IBM Plex Mono';font-size:13px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--ink-0);background:var(--gold);
+  padding:11px 22px;border:1px solid var(--gold);border-radius:var(--r);
+  text-decoration:none;cursor:pointer;transition:background .2s,transform .15s;
+}
+.btn:hover{background:var(--gold-2)}
+.btn:active{transform:translateY(1px)}
+.btn.ghost{background:transparent;color:var(--gold)}
+.btn.ghost:hover{background:rgba(233,174,63,.1)}
+.menu-btn{
+  display:none;background:none;border:1px solid var(--line-2);border-radius:var(--r);
+  width:42px;height:38px;cursor:pointer;position:relative;flex:none;
+}
+.menu-btn span{
+  position:absolute;left:10px;right:10px;height:2px;background:var(--gold);
+  transition:transform .25s,opacity .2s,top .25s;
+}
+.menu-btn span:nth-child(1){top:11px}
+.menu-btn span:nth-child(2){top:18px}
+.menu-btn span:nth-child(3){top:25px}
+body.nav-open .menu-btn span:nth-child(1){top:18px;transform:rotate(45deg)}
+body.nav-open .menu-btn span:nth-child(2){opacity:0}
+body.nav-open .menu-btn span:nth-child(3){top:18px;transform:rotate(-45deg)}
+
+/* ---------- hero ---------- */
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:150px 0 70px}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:54px;align-items:center}
+.eyebrow{
+  font-family:'IBM Plex Mono';font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--gold);display:flex;align-items:center;gap:12px;margin-bottom:22px;
+}
+.eyebrow::before{content:"";width:34px;height:1px;background:var(--gold);flex:none}
+.hero h1{font-size:clamp(58px,9vw,126px);font-weight:800;letter-spacing:.004em}
+.hero h1 .brkt{color:var(--blue);font-weight:700}
+.hero h1 .gold{color:var(--gold)}
+.dim{
+  margin-top:18px;max-width:540px;position:relative;height:30px;
+  font-family:'IBM Plex Mono';font-size:11.5px;color:var(--blue);letter-spacing:.06em;
+}
+.dim .rule{position:absolute;top:14px;left:0;right:0;height:1px;background:var(--line-2)}
+.dim .rule::before,.dim .rule::after{content:"";position:absolute;top:-5px;width:1px;height:11px;background:var(--line-2)}
+.dim .rule::before{left:0}
+.dim .rule::after{right:0}
+.dim span{position:absolute;top:4px;left:50%;transform:translateX(-50%);background:var(--ink-0);padding:0 12px;white-space:nowrap}
+.hero-sub{margin-top:26px;max-width:560px;font-size:18px;color:var(--mute)}
+.hero-sub strong{color:var(--paper);font-weight:600}
+.hero-cta{margin-top:32px;display:flex;gap:14px;flex-wrap:wrap}
+
+/* countdown */
+.count{
+  margin-top:38px;max-width:560px;position:relative;
+  border:1px solid var(--line-2);border-radius:var(--r);
+  background:rgba(10,21,40,.6);padding:18px 22px 20px;
+}
+.count::before,.count::after{
+  content:"";position:absolute;width:14px;height:14px;border:1px solid var(--gold);
+}
+.count::before{top:-1px;left:-1px;border-right:0;border-bottom:0}
+.count::after{bottom:-1px;right:-1px;border-left:0;border-top:0}
+.count .lbl{
+  font-family:'IBM Plex Mono';font-size:11px;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--gold);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
+}
+.count .lbl .right{color:var(--blue)}
+.cd{display:flex;gap:10px;margin-top:12px;align-items:flex-end}
+.cd .cell{flex:1;text-align:center;min-width:0}
+.cd .n{
+  font-family:'Big Shoulders Display';font-weight:800;line-height:.9;
+  font-size:clamp(38px,6vw,58px);color:var(--paper);font-variant-numeric:tabular-nums;
+}
+.cd .u{font-family:'IBM Plex Mono';font-size:10px;letter-spacing:.14em;color:var(--blue);text-transform:uppercase;margin-top:7px}
+.cd .sep{font-family:'Big Shoulders Display';font-weight:700;font-size:34px;color:var(--blue);padding-bottom:16px}
+.count .sub{margin-top:12px;font-family:'IBM Plex Mono';font-size:11.5px;color:var(--mute);letter-spacing:.04em}
+.count noscript p{margin-top:10px;font-family:'IBM Plex Mono';font-size:12px;color:var(--mute)}
+
+.hero-meta{
+  margin-top:36px;display:grid;grid-template-columns:repeat(4,auto);
+  width:fit-content;max-width:100%;
+  border:1px solid var(--line);border-radius:var(--r);background:rgba(11,24,48,.5);
+}
+.hero-meta div{padding:15px 22px;border-right:1px solid var(--line)}
+.hero-meta div:last-child{border-right:0}
+.hero-meta .k{font-family:'IBM Plex Mono';font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--blue)}
+.hero-meta .v{font-family:'Big Shoulders Display';font-weight:700;font-size:25px;letter-spacing:.03em;margin-top:2px}
+.hero-meta .v em{font-style:normal;color:var(--gold)}
+
+/* hero seal art */
+.hero-art{position:relative}
+.hero-art svg{width:100%;max-width:480px;height:auto;margin:0 auto}
+.ln{stroke:var(--blue);stroke-width:1.3;fill:none}
+.ln.faint{opacity:.45}
+.ln.gold{stroke:var(--gold)}
+.ln.dash{stroke-dasharray:5 7}
+.arc-t{
+  font-family:'IBM Plex Mono',monospace;font-size:14.5px;letter-spacing:6px;
+  fill:var(--gold);text-transform:uppercase;
+}
+@media (prefers-reduced-motion:no-preference){
+  .spin{animation:spin 90s linear infinite;transform-origin:220px 220px}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .draw{stroke-dasharray:1200;stroke-dashoffset:1200;animation:draw 2.4s ease forwards}
+  .draw.d2{animation-delay:.45s}
+  .draw.d3{animation-delay:.9s}
+  @keyframes draw{to{stroke-dashoffset:0}}
+}
+.art-caption{
+  margin-top:14px;font-family:'IBM Plex Mono';font-size:11px;color:var(--blue);
+  letter-spacing:.08em;display:flex;justify-content:space-between;gap:12px;
+  border-top:1px solid var(--line);padding-top:10px;max-width:480px;margin-left:auto;margin-right:auto;
+}
+
+/* ---------- world-clock marquee ---------- */
+.mq{
+  position:relative;z-index:1;overflow:hidden;
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  background:rgba(11,24,48,.55);
+}
+.mq-track{display:flex;width:max-content}
+.mq-g{display:flex;align-items:center}
+.mq-g span{
+  display:flex;align-items:center;gap:9px;padding:15px 0 15px 30px;
+  font-family:'IBM Plex Mono';font-size:12px;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--mute);white-space:nowrap;
+}
+.mq-g span::after{content:"·";color:var(--blue);padding-left:30px}
+.mq-g b{color:var(--gold);font-weight:500}
+.mq-g .lead{color:var(--paper)}
+@media (prefers-reduced-motion:no-preference){
+  .mq-track{animation:mq 38s linear infinite}
+  .mq-track:hover{animation-play-state:paused}
+  @keyframes mq{to{transform:translateX(-50%)}}
+}
+@media (prefers-reduced-motion:reduce){
+  .mq-track{width:auto;flex-wrap:wrap;justify-content:center}
+  .mq-g{flex-wrap:wrap;justify-content:center}
+  .mq-g.dupe{display:none}
+}
+
+/* ---------- sheet sections ---------- */
+.sheet{padding:104px 0;border-top:1px solid var(--line)}
+.sheet-head{display:flex;align-items:baseline;justify-content:space-between;gap:24px;margin-bottom:46px;flex-wrap:wrap}
+.sheet-no{
+  font-family:'IBM Plex Mono';font-size:12px;letter-spacing:.14em;color:var(--gold);
+  border:1px solid rgba(233,174,63,.4);padding:6px 12px;border-radius:var(--r);
+  text-transform:uppercase;white-space:nowrap;
+}
+.sheet h2{font-size:clamp(40px,5.4vw,68px);font-weight:700}
+.lede{max-width:700px;font-size:18px;color:var(--mute)}
+.lede strong{color:var(--paper)}
+
+/* stats */
+.stat-strip{
+  margin-top:46px;display:grid;grid-template-columns:repeat(4,1fr);
+  border:1px solid var(--line);border-radius:var(--r);overflow:hidden;
+}
+.stat{padding:28px 26px;border-right:1px solid var(--line);background:rgba(11,24,48,.45)}
+.stat:last-child{border-right:0}
+.stat .n{font-family:'Big Shoulders Display';font-size:46px;font-weight:800;color:var(--gold);line-height:1}
+.stat .l{font-family:'IBM Plex Mono';font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-top:8px}
+
+/* how it works */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.step{background:var(--ink-1);padding:34px 30px}
+.step .no{
+  font-family:'IBM Plex Mono';font-size:12px;letter-spacing:.14em;color:var(--blue);
+  display:flex;align-items:center;gap:10px;margin-bottom:16px;
+}
+.step .no::after{content:"";height:1px;flex:1;background:var(--line-2)}
+.step h3{font-size:26px;font-weight:700;margin-bottom:10px}
+.step h3 b{color:var(--gold);font-weight:700}
+.step p{color:var(--mute);font-size:15.5px}
+
+/* tracks */
+.tracks{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.track{background:var(--ink-1);padding:34px 32px;position:relative;transition:background .25s}
+.track:hover{background:var(--ink-2)}
+.track .code{
+  font-family:'IBM Plex Mono';font-size:11.5px;letter-spacing:.12em;color:var(--blue);
+  display:flex;justify-content:space-between;margin-bottom:18px;text-transform:uppercase;
+}
+.track h3{font-size:30px;font-weight:700;letter-spacing:.02em;margin-bottom:12px}
+.redact{
+  display:inline-block;color:transparent;user-select:none;border-radius:2px;
+  background:linear-gradient(110deg,var(--gold) 42%,var(--gold-2) 50%,var(--gold) 58%);
+  background-size:220% 100%;
+}
+@media (prefers-reduced-motion:no-preference){
+  .track:hover .redact{animation:sheen 1.6s ease infinite}
+  @keyframes sheen{to{background-position:-120% 0}}
+}
+.track p{color:var(--mute);font-size:15.5px}
+.track .build{
+  margin-top:18px;padding-top:16px;border-top:1px dashed var(--line-2);
+  font-family:'IBM Plex Mono';font-size:12px;color:var(--blue);letter-spacing:.04em;
+}
+.track .build b{color:var(--gold);font-weight:500}
+
+/* globe band */
+.globe{padding:96px 0;border-top:1px solid var(--line);text-align:center}
+.globe h2{font-size:clamp(38px,6vw,72px);font-weight:800}
+.globe h2 .gold{color:var(--gold)}
+.globe p{margin:20px auto 0;max-width:620px;color:var(--mute);font-size:17px}
+.globe .tags{
+  margin-top:26px;font-family:'IBM Plex Mono';font-size:11.5px;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--blue);
+}
+
+/* schedule */
+.tzbar{display:inline-flex;border:1px solid var(--line-2);border-radius:var(--r);overflow:hidden}
+.tzbar button{
+  font-family:'IBM Plex Mono';font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;
+  padding:9px 16px;background:transparent;color:var(--mute);border:0;cursor:pointer;transition:.2s;
+}
+.tzbar button[aria-pressed="true"]{background:var(--gold);color:var(--ink-0)}
+.tznote{display:block;margin-top:9px;font-family:'IBM Plex Mono';font-size:11px;color:var(--blue);letter-spacing:.06em;text-align:right}
+.sched-side{margin-left:auto}
+.days{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.day{border:1px solid var(--line);border-radius:var(--r);background:rgba(11,24,48,.45)}
+.day-head{padding:20px 24px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:baseline}
+.day-head h3{font-size:26px;font-weight:700}
+.day-head span{font-family:'IBM Plex Mono';font-size:11.5px;color:var(--gold);letter-spacing:.1em;text-transform:uppercase}
+.day ul{list-style:none;padding:14px 0}
+.day li{display:grid;grid-template-columns:96px 1fr;gap:14px;padding:11px 24px;font-size:14.5px;color:var(--mute)}
+.day li .t{font-family:'IBM Plex Mono';font-size:12px;color:var(--blue);padding-top:2px}
+.day li .e b{color:var(--paper);font-weight:600;display:block}
+.day li.key .e b{color:var(--gold)}
+
+/* sponsors */
+.sponsor-band{
+  border:1px solid var(--line);border-radius:var(--r);
+  background:linear-gradient(135deg, rgba(233,174,63,.07), rgba(11,24,48,.5));
+  padding:48px;display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center;
+}
+.sponsor-band h3{font-size:38px;font-weight:700;margin-bottom:14px}
+.sponsor-band p{color:var(--mute);max-width:540px}
+.tier-list{list-style:none;display:grid;gap:10px}
+.tier-list li{
+  display:flex;justify-content:space-between;gap:16px;
+  font-family:'IBM Plex Mono';font-size:13px;letter-spacing:.04em;
+  border-bottom:1px dashed var(--line-2);padding-bottom:10px;color:var(--mute);
+}
+.tier-list li b{color:var(--gold);font-weight:500}
+
+/* faq */
+.faq{max-width:840px}
+details{border:1px solid var(--line);border-radius:var(--r);background:rgba(11,24,48,.45);margin-bottom:12px}
+summary{
+  cursor:pointer;list-style:none;padding:20px 24px;
+  font-weight:600;font-size:16.5px;display:flex;justify-content:space-between;gap:18px;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:'IBM Plex Mono';color:var(--gold);font-size:20px;flex:none;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details .a{padding:0 24px 22px;color:var(--mute);font-size:15.5px;max-width:700px}
+
+/* final */
+.final{padding:130px 0;text-align:center;border-top:1px solid var(--line)}
+.final h2{font-size:clamp(48px,7.2vw,100px);font-weight:800}
+.final h2 .gold{color:var(--gold)}
+.final p{margin:20px auto 36px;max-width:540px;color:var(--mute);font-size:17px}
+
+/* footer */
+footer{border-top:1px solid var(--line);position:relative;z-index:1}
+.titleblock{
+  max-width:var(--max);margin:0 auto;
+  display:grid;grid-template-columns:2fr 1fr 1fr 1fr;
+  border-left:1px solid var(--line);border-right:1px solid var(--line);
+}
+.tb-cell{padding:18px 22px;border-right:1px solid var(--line);font-family:'IBM Plex Mono';font-size:12px;color:var(--mute);letter-spacing:.04em}
+.tb-cell:last-child{border-right:0}
+.tb-cell .k{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:4px}
+.tb-cell .v{color:var(--paper)}
+.tb-cell .v.gold{color:var(--gold)}
+.foot-base{
+  max-width:var(--max);margin:0 auto;padding:18px 28px;
+  display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  font-family:'IBM Plex Mono';font-size:11.5px;color:var(--blue);letter-spacing:.06em;
+  border-top:1px solid var(--line);
+}
+.foot-base a{color:var(--mute);text-decoration:none}
+.foot-base a:hover{color:var(--gold)}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(12px);transition:opacity .5s ease,transform .5s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+
+/* scroll progress */
+#progress{position:fixed;top:0;left:0;height:2px;width:0;background:var(--gold);z-index:60}
+
+/* self-drawing blueprint backdrop */
+.builder{position:fixed;inset:0;z-index:0;display:flex;align-items:center;justify-content:center;pointer-events:none}
+.builder svg{width:min(86vh,92vw);height:auto}
+#builder path{fill:none;stroke-dasharray:100;stroke-dashoffset:100;stroke-width:1.1}
+#builder .b-gold{stroke:rgba(233,174,63,.30);stroke-width:1.5}
+#builder .b-blue{stroke:rgba(94,134,186,.26)}
+#builder .b-faint{stroke:rgba(94,134,186,.16)}
+.b-stamp{opacity:0}
+.b-stamp circle{fill:none;stroke:rgba(233,174,63,.5);stroke-width:1.2}
+.b-stamp text{fill:rgba(233,174,63,.6);font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:2px}
+
+/* drawing-progress chip */
+.dwg-chip{
+  position:fixed;right:20px;bottom:20px;z-index:45;
+  display:flex;align-items:center;gap:10px;
+  font-family:'IBM Plex Mono';font-size:11px;letter-spacing:.12em;color:var(--gold);
+  background:rgba(7,15,31,.9);border:1px solid var(--line-2);border-radius:var(--r);
+  padding:8px 12px;pointer-events:none;
+}
+.dwg-chip .ring{width:20px;height:20px;transform:rotate(-90deg)}
+.ring-bg{fill:none;stroke:var(--line-2);stroke-width:3}
+.ring-fg{fill:none;stroke:var(--gold);stroke-width:3;stroke-dasharray:100;stroke-dashoffset:100;stroke-linecap:round}
+.dwg-chip.done{border-color:var(--gold)}
+
+.hero-art{will-change:transform}
+@media (prefers-reduced-motion:reduce){
+  #builder path{stroke-dashoffset:0}
+  .b-stamp{opacity:1}
+}
+@media (max-width:860px){.builder,.dwg-chip{display:none}}
+
+/* responsive */
+@media (max-width:1020px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-art{max-width:520px;margin:10px auto 0}
+  .stat-strip{grid-template-columns:repeat(2,1fr)}
+  .stat:nth-child(2){border-right:0}
+  .stat:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .steps{grid-template-columns:1fr}
+  .days{grid-template-columns:1fr}
+  .sponsor-band{grid-template-columns:1fr;padding:36px 28px}
+  .titleblock{grid-template-columns:1fr 1fr}
+  .tb-cell:nth-child(2){border-right:0}
+  .tb-cell:nth-child(-n+2){border-bottom:1px solid var(--line)}
+}
+@media (max-width:720px){
+  .menu-btn{display:block}
+  .nav-links{
+    position:fixed;top:66px;left:0;right:0;bottom:0;display:none;
+    flex-direction:column;align-items:flex-start;gap:0;
+    background:rgba(7,15,31,.97);backdrop-filter:blur(8px);
+    padding:28px;border-top:1px solid var(--line);
+  }
+  body.nav-open{overflow:hidden}
+  body.nav-open .nav-links{display:flex}
+  .nav-links a{font-size:16px;width:100%;padding:16px 0;border-bottom:1px dashed var(--line)}
+  .tracks{grid-template-columns:1fr}
+  .hero{padding-top:120px}
+  .hero-meta{grid-template-columns:1fr 1fr;width:100%}
+  .hero-meta div:nth-child(2){border-right:0}
+  .hero-meta div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .hero-meta div{padding:13px 18px}
+  .sheet{padding:80px 0}
+  .sched-side{margin-left:0}
+  .tznote{text-align:left}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="progress" aria-hidden="true"></div>
+<div class="builder" aria-hidden="true">
+  <svg id="builder" viewBox="0 0 440 440">
+    <path data-w="0,0.13"    pathLength="100" class="b-blue"  d="M40,40 H400 V400 H40 Z"/>
+    <path data-w="0.09,0.21" pathLength="100" class="b-faint" d="M56,56 H384 V384 H56 Z"/>
+    <path data-w="0.17,0.28" pathLength="100" class="b-faint" d="M220,70 V370"/>
+    <path data-w="0.25,0.46" pathLength="100" class="b-gold"  d="M145,150 L151,200 L220,232 L289,200 L295,150"/>
+    <path data-w="0.40,0.60" pathLength="100" class="b-blue"  d="M145,150 L220,180 L295,150 M145,150 L289,200 M295,150 L151,200"/>
+    <path data-w="0.55,0.70" pathLength="100" class="b-blue"  d="M151,200 L220,180 L289,200"/>
+    <path data-w="0.65,0.82" pathLength="100" class="b-gold"  d="M178,232 H262 V278 H178 Z"/>
+    <path data-w="0.77,0.90" pathLength="100" class="b-blue"  d="M178,232 L220,278 L262,232"/>
+    <g class="b-stamp" id="b-stamp">
+      <circle cx="330" cy="330" r="44"/>
+      <circle cx="330" cy="330" r="36"/>
+      <text x="330" y="327" text-anchor="middle">DNH</text>
+      <text x="330" y="343" text-anchor="middle">2026</text>
+    </g>
+  </svg>
+</div>
+<div class="dwg-chip" id="dwg-chip" aria-hidden="true">
+  <svg viewBox="0 0 36 36" class="ring"><circle cx="18" cy="18" r="15" class="ring-bg" pathLength="100"/><circle cx="18" cy="18" r="15" class="ring-fg" id="ring-fg" pathLength="100"/></svg>
+  <span id="dwg-pct">DWG 0%</span>
+</div>
+<header>
+  <nav class="nav" aria-label="Main">
+    <a class="brand" href="#top" aria-label="DevNest Hacks home">
+      <svg viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke="#E9AE3F" stroke-width="4.5" stroke-linejoin="round">
+        <path d="M14 16 L18 46 L50 64 L82 46 L86 16"/>
+        <path d="M14 16 L82 46 M86 16 L18 46 M14 16 L50 30 L86 16"/>
+        <path d="M31 64 H69 V90 H31 Z M31 64 L50 90 L69 64"/>
+      </svg>
+      <span class="brand-name">DevNest <b>Hacks</b></span>
+    </a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#how">Format</a></li>
+      <li><a href="#tracks">Tracks</a></li>
+      <li><a href="#schedule">Schedule</a></li>
+      <li><a href="#sponsors">Sponsors</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <div class="nav-right">
+      <a class="btn" href="#register">Register</a>
+      <button class="menu-btn" aria-expanded="false" aria-controls="nav-links" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="top" data-sheet="T-000">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">Jan 29–31, 2027 · Fully remote · Free to enter</p>
+      <h1>Theme<span class="brkt">:</span><br><span class="brkt">[</span><span class="gold">Sealed</span><span class="brkt">]</span></h1>
+      <div class="dim" aria-hidden="true">
+        <div class="rule"></div>
+        <span>DRAWINGS WITHHELD · ISSUED 01.29 · 6:00 PM ET</span>
+      </div>
+      <p class="hero-sub">A 48-hour, fully remote, AI-leveraged hackathon. The theme stays sealed until the opening ceremony — <strong>every builder on the planet hears it at the same minute and starts from zero.</strong> No head starts. No pre-baked demos.</p>
+
+      <div class="count" role="timer" aria-label="Countdown to theme reveal">
+        <div class="lbl"><span id="cd-label">Seal breaks in</span><span class="right">FRI 01.29 · 6:00 PM ET</span></div>
+        <div class="cd" aria-hidden="true">
+          <div class="cell"><div class="n" id="cd-d">––</div><div class="u">Days</div></div>
+          <div class="sep">:</div>
+          <div class="cell"><div class="n" id="cd-h">––</div><div class="u">Hrs</div></div>
+          <div class="sep">:</div>
+          <div class="cell"><div class="n" id="cd-m">––</div><div class="u">Min</div></div>
+          <div class="sep">:</div>
+          <div class="cell"><div class="n" id="cd-s">––</div><div class="u">Sec</div></div>
+        </div>
+        <div class="sub" id="cd-sub">Opening ceremony streams live, worldwide.</div>
+        <noscript><p>Opening ceremony: Friday, January 29, 2027 · 6:00 PM ET (22:00 UTC).</p></noscript>
+      </div>
+
+      <div class="hero-cta">
+        <a class="btn" href="#register">Register on Devpost</a>
+        <a class="btn ghost" href="#sponsors">Become a sponsor</a>
+      </div>
+      <div class="hero-meta">
+        <div><div class="k">Format</div><div class="v">Remote</div></div>
+        <div><div class="k">Length</div><div class="v">48 <em>hrs</em></div></div>
+        <div><div class="k">Target field</div><div class="v">300<em>–1,000</em></div></div>
+        <div><div class="k">Entry</div><div class="v">$0</div></div>
+      </div>
+    </div>
+
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 440 440" role="img">
+        <g class="spin">
+          <circle class="ln faint" cx="220" cy="220" r="210"/>
+          <circle class="ln faint dash" cx="220" cy="220" r="186"/>
+          <path id="arc" d="M220,52 a168,168 0 1,1 -0.01,0" fill="none"/>
+          <text class="arc-t"><textPath href="#arc">Devnest Hacks · Est. 2024 · Remote Worldwide · Devnest Hacks · Est. 2024 ·</textPath></text>
+        </g>
+        <circle class="ln gold" cx="220" cy="220" r="152"/>
+        <circle class="ln faint" cx="220" cy="220" r="144"/>
+        <!-- registration crosshairs -->
+        <g class="ln faint">
+          <circle cx="42" cy="220" r="9"/><path d="M28 220 H56 M42 206 V234"/>
+          <circle cx="398" cy="220" r="9"/><path d="M384 220 H412 M398 206 V234"/>
+        </g>
+        <!-- dashed centerline -->
+        <path class="ln dash" d="M220 118 V322" opacity=".6"/>
+        <!-- nest mark -->
+        <g stroke-linejoin="round">
+          <path class="ln gold draw" d="M145,162 L151,212 L220,244 L289,212 L295,162"/>
+          <path class="ln draw d2" d="M145,162 L220,192 L295,162 M145,162 L289,212 M295,162 L151,212"/>
+          <path class="ln draw d2" d="M151,212 L220,192 L289,212"/>
+          <path class="ln gold draw d3" d="M178,244 H262 V290 H178 Z"/>
+          <path class="ln draw d3" d="M178,244 L220,290 L262,244"/>
+        </g>
+        <text x="220" y="328" text-anchor="middle" fill="#E9AE3F" font-family="IBM Plex Mono, monospace" font-size="11" letter-spacing="3">OPENS 01.29 · 18:00 ET</text>
+      </svg>
+      <div class="art-caption">
+        <span>FIG. 01 — SITE SEAL, ROTATING</span>
+        <span>REV 2027.A</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WORLD CLOCK MARQUEE ================= -->
+<section class="mq" aria-label="Kickoff time around the world">
+  <div class="mq-track">
+    <div class="mq-g">
+      <span class="lead"><b>★</b> The seal breaks everywhere at once</span>
+      <span>Vancouver <b>3:00 PM Fri</b></span>
+      <span>Toronto <b>6:00 PM Fri</b></span>
+      <span>São Paulo <b>8:00 PM Fri</b></span>
+      <span>London <b>11:00 PM Fri</b></span>
+      <span>Lagos <b>12:00 AM Sat</b></span>
+      <span>Delhi <b>4:30 AM Sat</b></span>
+      <span>Singapore <b>7:00 AM Sat</b></span>
+      <span>Sydney <b>10:00 AM Sat</b></span>
+    </div>
+    <div class="mq-g dupe" aria-hidden="true">
+      <span class="lead"><b>★</b> The seal breaks everywhere at once</span>
+      <span>Vancouver <b>3:00 PM Fri</b></span>
+      <span>Toronto <b>6:00 PM Fri</b></span>
+      <span>São Paulo <b>8:00 PM Fri</b></span>
+      <span>London <b>11:00 PM Fri</b></span>
+      <span>Lagos <b>12:00 AM Sat</b></span>
+      <span>Delhi <b>4:30 AM Sat</b></span>
+      <span>Singapore <b>7:00 AM Sat</b></span>
+      <span>Sydney <b>10:00 AM Sat</b></span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="sheet" id="about" data-sheet="G-001">
+  <div class="wrap">
+    <div class="sheet-head reveal">
+      <h2>The premise</h2>
+      <span class="sheet-no">Sheet G-001 · General</span>
+    </div>
+    <p class="lede reveal">DevNest runs differently. <strong>The theme — and the four tracks under it — stay sealed until the opening ceremony on Friday night.</strong> Every team hears it at the same moment and starts from zero, so judging rewards speed of thinking, not weeks of quiet pre-building. What we will say publicly: it's a real-world theme with real industry judges, shipped software beats slideware, and AI tools aren't just allowed — they're the point.</p>
+    <div class="stat-strip reveal">
+      <div class="stat"><div class="n" data-count="90" data-suffix="+">90+</div><div class="l">Hackers, first edition</div></div>
+      <div class="stat"><div class="n" data-count="18" data-prefix="$" data-suffix="K">$18K</div><div class="l">Sponsor value raised</div></div>
+      <div class="stat"><div class="n" data-count="6">6</div><div class="l">Founding sponsors</div></div>
+      <div class="stat"><div class="n" data-count="100" data-suffix="%">100%</div><div class="l">Remote · worldwide</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= HOW IT WORKS ================= -->
+<section class="sheet" id="how" data-sheet="G-002">
+  <div class="wrap">
+    <div class="sheet-head reveal">
+      <h2>How it works</h2>
+      <span class="sheet-no">Sheet G-002 · Sequence</span>
+    </div>
+    <div class="steps reveal">
+      <div class="step">
+        <div class="no">STEP 01</div>
+        <h3>Register</h3>
+        <p>Sign up on Devpost and join the Discord. Solo or teams of up to four — find teammates at our opening-night mixer if you need them.</p>
+      </div>
+      <div class="step">
+        <div class="no">STEP 02 · FRI 6 PM ET</div>
+        <h3>The seal <b>breaks</b></h3>
+        <p>Theme and four tracks revealed live on stream. Track briefs, judging criteria, and sponsor challenges are issued in that moment — to everyone at once.</p>
+      </div>
+      <div class="step">
+        <div class="no">STEP 03 · 48 HOURS</div>
+        <h3>Build &amp; ship</h3>
+        <p>Hack from wherever you are with any AI tools you like. Submit a repo, a demo video under three minutes, and a short write-up by Sunday 8 PM ET.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TRACKS ================= -->
+<section class="sheet" id="tracks" data-sheet="S-101">
+  <div class="wrap">
+    <div class="sheet-head reveal">
+      <h2>Four tracks. All sealed.</h2>
+      <span class="sheet-no">Sheet S-101 · Withheld</span>
+    </div>
+    <p class="lede reveal" style="margin-bottom:46px">Each track opens at kickoff with its own brief, its own judges, and its own prize pool. Until then, this is everything we're publishing.</p>
+    <div class="tracks reveal">
+      <div class="track">
+        <div class="code"><span>Track 01</span><span>Sealed</span></div>
+        <h3><span class="redact">Redacted Name</span></h3>
+        <p>Track brief, judging criteria, prize pool, and naming sponsor — issued live at the opening ceremony.</p>
+        <div class="build">STATUS — <b>OPENS 01.29 · 6:00 PM ET</b></div>
+      </div>
+      <div class="track">
+        <div class="code"><span>Track 02</span><span>Sealed</span></div>
+        <h3><span class="redact">Redacted Name Long</span></h3>
+        <p>Track brief, judging criteria, prize pool, and naming sponsor — issued live at the opening ceremony.</p>
+        <div class="build">STATUS — <b>OPENS 01.29 · 6:00 PM ET</b></div>
+      </div>
+      <div class="track">
+        <div class="code"><span>Track 03</span><span>Sealed</span></div>
+        <h3><span class="redact">Redacted</span></h3>
+        <p>Track brief, judging criteria, prize pool, and naming sponsor — issued live at the opening ceremony.</p>
+        <div class="build">STATUS — <b>OPENS 01.29 · 6:00 PM ET</b></div>
+      </div>
+      <div class="track">
+        <div class="code"><span>Track 04</span><span>Sealed</span></div>
+        <h3><span class="redact">Redacted Track</span></h3>
+        <p>Track brief, judging criteria, prize pool, and naming sponsor — issued live at the opening ceremony.</p>
+        <div class="build">STATUS — <b>OPENS 01.29 · 6:00 PM ET</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GLOBE BAND ================= -->
+<section class="globe">
+  <div class="wrap reveal">
+    <h2>No venue. No visa.<br><span class="gold">No plane ticket.</span></h2>
+    <p>DevNest is remote because a hackathon shouldn't depend on where you live. If you can get online, you can compete: the schedule converts to your timezone, mentors cover the clock across regions, and judging happens over stream and video. Your location never touches your score.</p>
+    <div class="tags">100% remote · Discord-based · Ages 13+ · Worldwide</div>
+  </div>
+</section>
+
+<!-- ================= SCHEDULE ================= -->
+<section class="sheet" id="schedule" data-sheet="G-003">
+  <div class="wrap">
+    <div class="sheet-head reveal">
+      <h2>The weekend</h2>
+      <div class="sched-side">
+        <div class="tzbar" role="group" aria-label="Schedule timezone">
+          <button id="tz-et" aria-pressed="true" type="button">ET</button>
+          <button id="tz-local" aria-pressed="false" type="button">My time</button>
+        </div>
+        <span class="tznote" id="tznote">Times in ET (UTC−5)</span>
+      </div>
+    </div>
+    <div class="days reveal">
+      <div class="day">
+        <div class="day-head"><h3>Friday</h3><span>Jan 29 · Mobilize</span></div>
+        <ul>
+          <li class="key"><span class="t" data-utc="2027-01-29T23:00:00Z" data-et="6:00 PM">6:00 PM</span><span class="e"><b>Opening ceremony — seal broken</b>Theme + four tracks revealed live</span></li>
+          <li><span class="t" data-utc="2027-01-29T23:45:00Z" data-et="6:45 PM">6:45 PM</span><span class="e"><b>Team formation</b>Find teammates in Discord, 1–4 per team</span></li>
+          <li class="key"><span class="t" data-utc="2027-01-30T01:00:00Z" data-et="8:00 PM">8:00 PM</span><span class="e"><b>Hacking begins</b>The 48-hour clock starts</span></li>
+          <li><span class="t" data-utc="2027-01-30T02:00:00Z" data-et="9:00 PM">9:00 PM</span><span class="e"><b>Workshop: AI-first building</b>Shipping fast with modern AI tooling</span></li>
+        </ul>
+      </div>
+      <div class="day">
+        <div class="day-head"><h3>Saturday</h3><span>Jan 30 · Build</span></div>
+        <ul>
+          <li><span class="t" data-utc="2027-01-30T16:00:00Z" data-et="11:00 AM">11:00 AM</span><span class="e"><b>Industry panel</b>Operators from the theme's industry — you'll know them by then</span></li>
+          <li><span class="t" data-utc="2027-01-30T19:00:00Z" data-et="2:00 PM">2:00 PM</span><span class="e"><b>Mentor office hours</b>Technical and domain mentors on call</span></li>
+          <li><span class="t" data-utc="2027-01-30T23:00:00Z" data-et="6:00 PM">6:00 PM</span><span class="e"><b>Checkpoint</b>Optional progress check, early feedback</span></li>
+          <li><span class="t" data-utc="2027-01-31T04:59:00Z" data-et="11:59 PM">11:59 PM</span><span class="e"><b>Late-night socials</b>Mini-events and challenges in Discord</span></li>
+        </ul>
+      </div>
+      <div class="day">
+        <div class="day-head"><h3>Sunday</h3><span>Jan 31 · Hand over</span></div>
+        <ul>
+          <li class="key"><span class="t" data-utc="2027-02-01T01:00:00Z" data-et="8:00 PM">8:00 PM</span><span class="e"><b>Submissions close</b>Devpost locks — repo, demo video, write-up</span></li>
+          <li><span class="t" data-utc="2027-02-01T01:30:00Z" data-et="8:30 PM">8:30 PM</span><span class="e"><b>Judging</b>Live demos for finalists</span></li>
+          <li class="key"><span class="t" data-utc="2027-02-01T03:00:00Z" data-et="10:00 PM">10:00 PM</span><span class="e"><b>Closing ceremony</b>Winners announced, prizes awarded</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SPONSORS ================= -->
+<section class="sheet" id="sponsors" data-sheet="G-004">
+  <div class="wrap">
+    <div class="sheet-head reveal">
+      <h2>Sponsors &amp; judges</h2>
+      <span class="sheet-no">Sheet G-004 · Partners</span>
+    </div>
+    <div class="sponsor-band reveal">
+      <div>
+        <h3>Put your name on the drawings</h3>
+        <p>DevNest's first edition drew 90+ hackers and six sponsors. The 2026 edition targets a field of 300–1,000 builders. Sponsors see the sealed theme and tracks in advance under NDA — so a track, a judge seat, or a challenge statement can be built around your product before any participant knows what's coming. Tiers run $1K–$5K CAD, plus in-kind and API-credit options.</p>
+        <div class="hero-cta" style="margin-top:28px">
+          <a class="btn ghost" href="mailto:sponsors@devnesthacks.com">Request the sponsor deck</a>
+        </div>
+      </div>
+      <ul class="tier-list">
+        <li><span>Title sponsor</span><b>1 available</b></li>
+        <li><span>Track sponsor</span><b>4 available</b></li>
+        <li><span>Community partner</span><b>Open</b></li>
+        <li><span>API credits / in-kind</span><b>Open</b></li>
+        <li><span>Judge or mentor</span><b>Open</b></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="sheet" id="faq" data-sheet="G-005">
+  <div class="wrap">
+    <div class="sheet-head reveal">
+      <h2>FAQ</h2>
+      <span class="sheet-no">Sheet G-005 · Notes</span>
+    </div>
+    <div class="faq reveal">
+      <details>
+        <summary>Who can participate?</summary>
+        <div class="a">Anyone 13+, anywhere in the world — students, new grads, and working engineers alike. No specialized background needed: every track is approachable from a general software stack, and the brief tells you everything when the seal breaks.</div>
+      </details>
+      <details>
+        <summary>I'm not in North America. Is this still for me?</summary>
+        <div class="a">Completely. The event is built remote-first: the schedule above converts to your timezone, mentors are staggered across regions, and core moments are streamed and recorded. If a finalist demo time is brutal in your zone, we'll work around it.</div>
+      </details>
+      <details>
+        <summary>Can I use AI tools?</summary>
+        <div class="a">Yes — it's encouraged. DevNest is an AI-leveraged hackathon: use coding assistants, LLM APIs, and generation tools freely. You're judged on what you shipped against your track brief, and on whether you can explain how it works.</div>
+      </details>
+      <details>
+        <summary>Do I need a team?</summary>
+        <div class="a">Teams are 1–4 people. Solo submissions are fine, and we run team formation in Discord on opening night if you want collaborators.</div>
+      </details>
+      <details>
+        <summary>What does it cost?</summary>
+        <div class="a">Nothing. Registration is free, and sponsor-provided API credits and tools are available to all participants during the event.</div>
+      </details>
+      <details>
+        <summary>What do I have to submit?</summary>
+        <div class="a">A Devpost submission with your repo, a demo video under three minutes, and a short write-up covering the problem, what you built, and what you'd build next. Submissions lock Sunday at 8:00 PM ET — use the "My time" toggle above to see your local deadline.</div>
+      </details>
+      <details>
+        <summary>Why is the theme sealed?</summary>
+        <div class="a">Fairness. When a theme is public for weeks, the winners are usually whoever quietly built in advance. Sealing it means every team starts from zero at the same minute, and 48 hours actually means 48 hours.</div>
+      </details>
+      <details>
+        <summary>Can I prepare anything beforehand?</summary>
+        <div class="a">Yes — anything theme-agnostic. Set up your dev environment, accounts, boilerplate, and team. Project code written before the clock starts is grounds for disqualification, and finalists walk judges through their commit history.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FINAL CTA ================= -->
+<section class="final" id="register" data-sheet="REG">
+  <div class="wrap reveal">
+    <p class="eyebrow" style="justify-content:center">Registration open · Devpost</p>
+    <h2>Same theme.<br><span class="gold">Same minute.</span></h2>
+    <p>Anywhere on Earth. 48 hours, four sealed tracks — nobody knows what's coming, including the favourites.</p>
+    <a class="btn" href="https://devpost.com" target="_blank" rel="noopener">Register on Devpost →</a>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER / TITLE BLOCK ================= -->
+<footer>
+  <div class="titleblock">
+    <div class="tb-cell">
+      <div class="k">Project</div>
+      <div class="v">DevNest Hacks 2027 — Theme Sealed Until Kickoff</div>
+    </div>
+    <div class="tb-cell">
+      <div class="k">Date</div>
+      <div class="v gold">Jan 29–31, 2027</div>
+    </div>
+    <div class="tb-cell">
+      <div class="k">Location</div>
+      <div class="v">Remote · Worldwide</div>
+    </div>
+    <div class="tb-cell">
+      <div class="k">Drawing no.</div>
+      <div class="v">DNH-2027-A</div>
+    </div>
+  </div>
+  <div class="foot-base">
+    <span>© 2026 DevNest Hacks · Est. 2024</span>
+    <span>
+      <a href="mailto:hello@devnesthacks.com">Contact</a> ·
+      <a href="mailto:sponsors@devnesthacks.com">Sponsors</a> ·
+      <a href="#" rel="noopener">Discord</a> ·
+      <a href="#" rel="noopener">Instagram</a> ·
+      <a href="#" rel="noopener">Code of Conduct</a>
+    </span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var $=function(s){return document.querySelector(s)};
+  var $$=function(s){return Array.prototype.slice.call(document.querySelectorAll(s))};
+
+  /* mobile nav */
+  var mb=$('.menu-btn');
+  if(mb){
+    mb.addEventListener('click',function(){
+      var open=document.body.classList.toggle('nav-open');
+      mb.setAttribute('aria-expanded',open?'true':'false');
+    });
+    $$('.nav-links a').forEach(function(a){
+      a.addEventListener('click',function(){
+        document.body.classList.remove('nav-open');
+        mb.setAttribute('aria-expanded','false');
+      });
+    });
+  }
+
+  /* scroll reveal */
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+  },{threshold:.12});
+  $$('.reveal').forEach(function(el){ io.observe(el); });
+
+  /* countdown — seal break, hack start, submissions close */
+  var SEAL=Date.parse('2027-01-29T23:00:00Z');
+  var START=Date.parse('2027-01-30T01:00:00Z');
+  var END=Date.parse('2027-02-01T01:00:00Z');
+  var cd={d:$('#cd-d'),h:$('#cd-h'),m:$('#cd-m'),s:$('#cd-s'),lab:$('#cd-label')};
+  function pad(n){return (n<10?'0':'')+n}
+  function tick(){
+    var now=Date.now(),t,label;
+    if(now<SEAL){ t=SEAL-now; label='Seal breaks in'; }
+    else if(now<START){ t=START-now; label='Seal broken — hacking begins in'; }
+    else if(now<END){ t=END-now; label='48-hour clock — submissions close in'; }
+    else { t=0; label='Edition complete — see you in 2028'; }
+    cd.d.textContent=pad(Math.floor(t/864e5));
+    cd.h.textContent=pad(Math.floor(t/36e5)%24);
+    cd.m.textContent=pad(Math.floor(t/6e4)%60);
+    cd.s.textContent=pad(Math.floor(t/1e3)%60);
+    cd.lab.textContent=label;
+  }
+  if(cd.d){ tick(); setInterval(tick,1000); }
+
+  /* localized kickoff line */
+  try{
+    var zone=Intl.DateTimeFormat().resolvedOptions().timeZone;
+    var f=new Intl.DateTimeFormat(undefined,{weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});
+    var sub=$('#cd-sub');
+    if(sub && zone){ sub.textContent='Your local kickoff — '+f.format(new Date(SEAL))+' ('+zone+')'; }
+  }catch(e){}
+
+  /* schedule timezone toggle */
+  var bET=$('#tz-et'), bLoc=$('#tz-local'), note=$('#tznote');
+  function setMode(local){
+    $$('.day .t').forEach(function(t){
+      if(local){
+        try{
+          var fmt=new Intl.DateTimeFormat(undefined,{weekday:'short',hour:'numeric',minute:'2-digit'});
+          t.textContent=fmt.format(new Date(t.getAttribute('data-utc')));
+        }catch(e){ t.textContent=t.getAttribute('data-et'); }
+      } else {
+        t.textContent=t.getAttribute('data-et');
+      }
+    });
+    bET.setAttribute('aria-pressed',local?'false':'true');
+    bLoc.setAttribute('aria-pressed',local?'true':'false');
+    try{
+      note.textContent=local?('Times in '+Intl.DateTimeFormat().resolvedOptions().timeZone):'Times in ET (UTC−5)';
+    }catch(e){ note.textContent=local?'Times in your local zone':'Times in ET (UTC−5)'; }
+  }
+  if(bET&&bLoc){
+    bET.addEventListener('click',function(){setMode(false)});
+    bLoc.addEventListener('click',function(){setMode(true)});
+    try{
+      var z=Intl.DateTimeFormat().resolvedOptions().timeZone||'';
+      setMode(!/America\/(Toronto|New_York|Montreal|Detroit)/.test(z));
+    }catch(e){ setMode(false); }
+  }
+
+  /* ---- scroll-driven layer: blueprint builder, progress, ghosts, parallax ---- */
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var prog=document.getElementById('progress');
+  var bp=$$('#builder path[data-w]');
+  var stamp=document.getElementById('b-stamp');
+  var ringFg=document.getElementById('ring-fg');
+  var chip=document.getElementById('dwg-chip');
+  var pct=document.getElementById('dwg-pct');
+  var heroArt=document.querySelector('.hero-art');
+  var heroSvg=document.querySelector('.hero-art svg');
+  function clamp01(v){return v<0?0:v>1?1:v}
+  function onScroll(){
+    var doc=document.documentElement.scrollHeight-window.innerHeight;
+    var p=doc>0?clamp01(window.scrollY/(doc*0.97)):0;
+    if(prog) prog.style.width=(p*100)+'%';
+    if(!reduce){
+      bp.forEach(function(path){
+        var w=path.getAttribute('data-w').split(',');
+        var a=parseFloat(w[0]), b=parseFloat(w[1]);
+        path.style.strokeDashoffset=String(100*(1-clamp01((p-a)/(b-a))));
+      });
+      if(stamp) stamp.style.opacity=String(clamp01((p-0.9)/0.1));
+    }
+    if(ringFg) ringFg.style.strokeDashoffset=String(100*(1-p));
+    if(pct&&chip){
+      if(p>=0.995){ pct.textContent='DWG ISSUED'; chip.classList.add('done'); }
+      else { pct.textContent='DWG '+Math.round(p*100)+'%'; chip.classList.remove('done'); }
+    }
+    var y=window.scrollY;
+    if(!reduce&&window.innerWidth>720){
+      if(heroArt) heroArt.style.transform='translateY('+(y*0.12)+'px)';
+      if(heroSvg) heroSvg.style.transform='rotate('+(y*0.025)+'deg)';
+    }
+  }
+  var ticking=false;
+  window.addEventListener('scroll',function(){
+    if(!ticking){ ticking=true; requestAnimationFrame(function(){ onScroll(); ticking=false; }); }
+  },{passive:true});
+  window.addEventListener('resize',onScroll);
+  window.addEventListener('load',onScroll);
+  onScroll();
+
+  /* stat counters */
+  var cio=new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(!e.isIntersecting) return;
+      cio.unobserve(e.target);
+      var el2=e.target, target=parseInt(el2.getAttribute('data-count'),10);
+      var pre=el2.getAttribute('data-prefix')||'', suf=el2.getAttribute('data-suffix')||'';
+      if(reduce){ el2.textContent=pre+target+suf; return; }
+      var t0=null, dur=1300;
+      function step(ts){
+        if(!t0) t0=ts;
+        var k=Math.min((ts-t0)/dur,1); k=1-Math.pow(1-k,3);
+        el2.textContent=pre+Math.round(target*k)+suf;
+        if(k<1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    });
+  },{threshold:.6});
+  $$('[data-count]').forEach(function(el2){ cio.observe(el2); });
+})();
+</script>
+</body>
+</html>
